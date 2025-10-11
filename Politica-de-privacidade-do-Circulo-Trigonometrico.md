@@ -27,7 +27,7 @@
 
   <h2>5. Contato</h2>
   <p>Em caso de dúvidas ou solicitações, entre em contato pelo e-mail:  
-    <a href="mailto:seu-email@gmail.com">seu-email@gmail.com</a>
+    <a href="mailto:rafael.augustopro@gmail.com">rafael.augustopro@gmail.com</a>
   </p>
 </body>
 </html>
