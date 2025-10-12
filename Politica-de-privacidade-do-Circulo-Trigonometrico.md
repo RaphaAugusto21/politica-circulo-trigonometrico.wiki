@@ -8,7 +8,7 @@
   <h1>Política de Privacidade</h1>
   <p><strong>Última atualização:</strong> outubro de 2025</p>
 
-  <p>O aplicativo <strong>Círculo Trigonométrico</strong>, desenvolvido por <strong>Rafael Augusto</strong>, respeita sua privacidade e está comprometido em proteger as informações pessoais dos usuários.</p>
+  <p>O aplicativo <strong>Círculo Trigonométrico 2D</strong>, desenvolvido por <strong>Rafael Augusto</strong>, respeita sua privacidade e está comprometido em proteger as informações pessoais dos usuários.</p>
 
   <h2>1. Coleta de Dados</h2>
   <p>O aplicativo <strong>não coleta, armazena nem compartilha</strong> nenhum tipo de dado pessoal, localização, áudio, imagem ou informação de uso.</p>
