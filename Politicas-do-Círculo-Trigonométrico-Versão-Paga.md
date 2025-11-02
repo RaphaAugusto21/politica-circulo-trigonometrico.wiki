@@ -20,10 +20,8 @@
   <p>O aplicativo não solicita permissões especiais no dispositivo, funcionando apenas como uma ferramenta educativa offline.</p>
 
   <h2>4. Publicidade (versão paga)</h2>
-  <p>A versão paga do aplicativo não fornece anúncios pelo <strong>Google AdMob</strong>, que podem usar cookies e identificadores anônimos.</p>
-  <p>Você pode consultar as políticas do Google em:  
-    <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
-  </p>
+  <p>A versão paga do aplicativo não fornece anúncios pelo <strong>Google AdMob</strong>.</p>
+
 
   <h2>5. Contato</h2>
   <p>Em caso de dúvidas ou solicitações, entre em contato pelo e-mail:  
