@@ -2,7 +2,7 @@
 
 **Última atualização:** maio de 2026
 
-O aplicativo **Calculadora Financeira**, desenvolvido por **Rafael Augusto**, respeita sua privacidade e busca oferecer uma experiência simples, segura e transparente aos usuários.
+O aplicativo **Rescisão Fácil - Calculadora**, desenvolvido por **Rafael Augusto**, respeita sua privacidade e busca oferecer uma experiência simples, segura e transparente aos usuários.
 
 > **Observação importante:** este aplicativo fornece apenas estimativas informativas.  
 > Os valores calculados podem variar conforme descontos, FGTS, INSS, IRRF, aviso prévio, convenção coletiva, regras trabalhistas e legislação vigente.  
