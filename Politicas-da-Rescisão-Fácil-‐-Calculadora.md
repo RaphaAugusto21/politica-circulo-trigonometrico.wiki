@@ -62,13 +62,26 @@ Seu conteúdo é voltado para usuários que desejam realizar estimativas finance
 
 Caso você seja responsável por um menor de idade e entenda que houve uso inadequado, entre em contato conosco.
 
-## 8. Alterações nesta Política
+## 8. Fontes oficiais e não afiliação governamental
+
+Este aplicativo utiliza informações públicas e gerais relacionadas à legislação trabalhista brasileira e a cálculos estimativos de rescisão.
+
+Fontes oficiais de referência:
+
+- Consolidação das Leis do Trabalho - CLT: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
+- FGTS: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fgts
+- INSS: https://www.gov.br/inss/pt-br
+- Receita Federal do Brasil: https://www.gov.br/receitafederal/pt-br
+
+Este aplicativo é independente e não representa, não é afiliado, não é autorizado e não é endossado por qualquer órgão governamental.
+
+## 9. Alterações nesta Política
 
 Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo, mudanças legais ou alterações em serviços de terceiros, como publicidade ou compras no aplicativo.
 
 A data da última atualização será sempre informada no início deste documento.
 
-## 9. Contato
+## 10. Contato
 
 Em caso de dúvidas, solicitações ou questões relacionadas à privacidade, entre em contato pelo e-mail:
 
