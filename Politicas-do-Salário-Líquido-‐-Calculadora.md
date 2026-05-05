@@ -103,7 +103,22 @@ Caso você seja responsável por um menor de idade e entenda que houve uso inade
 
 ---
 
-## 9. Alterações nesta Política
+## 9. Fontes oficiais e não afiliação governamental
+
+Este aplicativo utiliza informações públicas e gerais relacionadas à legislação trabalhista brasileira, contribuições previdenciárias e imposto de renda.
+
+Fontes oficiais de referência:
+
+- Consolidação das Leis do Trabalho - CLT: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
+- Instituto Nacional do Seguro Social - INSS: https://www.gov.br/inss/pt-br
+- Receita Federal do Brasil: https://www.gov.br/receitafederal/pt-br
+- Governo Federal: https://www.gov.br
+
+Este aplicativo é independente e não representa, não é afiliado, não é autorizado e não é endossado por qualquer órgão governamental.
+
+Os cálculos apresentados são apenas estimativas informativas e não substituem holerite, contracheque, folha de pagamento, contador, setor de RH, advogado, sindicato ou orientação trabalhista oficial.
+
+## 10. Alterações nesta Política
 
 Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias no aplicativo, mudanças legais ou alterações em serviços de terceiros, como publicidade ou compras no aplicativo.
 
