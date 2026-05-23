@@ -69,7 +69,7 @@ Este aplicativo utiliza informações públicas e gerais relacionadas à legisla
 Fontes oficiais de referência:
 
 - Consolidação das Leis do Trabalho - CLT: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
-- FGTS: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fgts
+- FGTS: https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital
 - INSS: https://www.gov.br/inss/pt-br
 - Receita Federal do Brasil: https://www.gov.br/receitafederal/pt-br
 
